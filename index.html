@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>郵便番号検索</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" 
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" 
+          crossorigin=""/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>郵便番号検索</h1>
+        <div class="search-box">
+            <label for="zipcode">郵便番号を入力してください（ハイフンなし7桁）:</label>
+            <input type="text" id="zipcode" placeholder="例: 1000001" maxlength="7" pattern="\d{7}">
+            <button id="searchBtn">検索</button>
+        </div>
+        <div id="result" class="result"></div>
+        <div id="error" class="error"></div>
+        <!-- 地図表示エリア -->
+        <div id="mapContainer" class="map-container">
+            <div id="map"></div>
+        </div>
+    </div>
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" 
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" 
+            crossorigin=""></script>
+    <script src="script.js"></script>
+</body>
+</html>
